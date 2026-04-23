@@ -45,7 +45,7 @@ class TrainingConfig:
     warmup_ratio: float = 0.1
     max_grad_norm: float = 1.0
     num_workers: int = 0
-    device: str = "cpu"
+    device: str = "cuda"
 
     threshold_min: float = -10.0
     threshold_max: float = 10.0
