@@ -1,4 +1,4 @@
-# Reproducibility checklist (publication-oriented)
+# Reproducibility checklist - generated suggestion
 
 Use this before submitting results or a camera-ready paper.
 
@@ -40,6 +40,3 @@ Use this before submitting results or a camera-ready paper.
 - [ ] For two systems on the **same** validation examples, use paired bootstrap (`run_paper_report.py --compare-per-example`).
 - [ ] Confirm both `*_per_example.json` files align by construction (same dataset, same order).
 
-## What not to claim without extra work
-
-- [ ] Test-set numbers require a separate held-out or official evaluation script; this repo defaults to **validation** metrics unless you add a test pipeline.

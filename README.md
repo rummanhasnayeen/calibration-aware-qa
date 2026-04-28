@@ -1,6 +1,6 @@
 # Calibration-Aware Extractive Reading Comprehension QA on SQuAD 2.0
 
-This project implements a modular, course-friendly extractive QA system with:
+This project implements a modular extractive QA system with:
 
 - one shared `bert-base-uncased` encoder
 - a span prediction head (`start_logits`, `end_logits`)
