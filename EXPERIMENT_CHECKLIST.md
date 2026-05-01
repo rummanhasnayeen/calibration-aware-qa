@@ -1,7 +1,5 @@
 # Reproducibility checklist - generated suggestion
 
-Use this before submitting results or a camera-ready paper.
-
 ## Environment
 
 - [ ] Python version recorded (e.g. `python --version`).
